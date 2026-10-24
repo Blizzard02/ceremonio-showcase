@@ -8,6 +8,7 @@ Live at **[ceremonio.vercel.app](https://ceremonio.vercel.app)**.
 
 > This is a showcase/overview repo. Ceremonio is a group product meant for real market, so its full source stays private. This page describes what
 > the app does and how it's built.
+<img width="1718" height="983" alt="Screenshot_12" src="https://github.com/user-attachments/assets/597efac5-82eb-4638-a918-cb81f384b6aa" />
 
 ![screenshot placeholder](https://placehold.co/900x500?text=Screenshots+coming+soon)
 
